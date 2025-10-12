@@ -1,44 +1,47 @@
-# Reseller Management Web Application Blueprint
 
-## 1. Project Overview
+# Project Blueprint: Diwali Celebration Website
 
-This document outlines the plan for building a complete Reseller Management Web Application. The application will feature two distinct user roles, Admin and Reseller, with role-based access control. It will be a Single Page Application (SPA) built using React, with Firebase for authentication and database services.
+## 1. Overview
 
-## 2. Core Features & Design
+This project is a visually rich, single-page web application to celebrate the festival of Diwali. It will feature a modern, festive design, incorporating traditional Diwali elements with interactive components to create an engaging user experience. The site will be built using Astro.js and React, optimized for performance and visual appeal.
 
-### Style and Design
-*   **UI Framework:** React with functional components and Hooks.
-*   **Styling:** Tailwind CSS for a modern, utility-first approach.
-*   **Responsiveness:** Mobile-first responsive design.
-*   **Visuals:**
-    *   Dashboard cards for displaying statistics.
-    *   Sidebar navigation for easy access to different sections.
-    *   Toasts/snackbars for user feedback on actions.
-    *   Loaders to indicate data fetching.
-    *   Dark mode toggle for user preference.
+## 2. Style, Design, and Features (Initial Version)
 
-### Features
-*   **Authentication:**
-    *   User registration and login using Firebase Authentication (Email/Password and Google Sign-In).
-    *   Resellers register with a `pending` status.
-*   **Role-Based Access Control:**
-    *   **Admin:** Can approve/reject reseller applications, view all resellers, and see application-wide statistics.
-    *   **Reseller:** Can manage their profile, add products/orders, and view their order history once approved.
-*   **Database:**
-    *   Firestore will be used to store user information, orders, and products.
-    *   `/users` collection for user data.
-    *   `/orders` collection for order data.
-    *   `/products` collection for product data.
-*   **Routing:**
-    *   Protected routes for admin and reseller dashboards using React Router.
+### 2.1. Visual Design
 
-## 3. Current Plan: Initial Scaffolding
+*   **Color Palette:**
+    *   **Primary:** Deep Indigo (`#2c3e50`) for the background, evoking a night sky.
+    *   **Accents:** Bright Gold (`#ffd700`), Vibrant Orange (`#ff8c00`), and Warm Red (`#dc3545`) for text, highlights, and interactive elements.
+    *   **Texture:** A subtle noise texture will be applied to the background to add a premium, tactile feel.
+*   **Typography:**
+    *   **Headings:** A festive, elegant script font (e.g., "Lobster" or a similar Google Font).
+    *   **Body:** A clean, modern sans-serif font (e.g., "Lato") for readability.
+*   **Iconography:**
+    *   Use icons of diyas (oil lamps), lanterns, and fireworks to enhance the theme.
+*   **Layout:**
+    *   A centered, single-column layout that is mobile-responsive.
+    *   A prominent hero section with a large, welcoming message.
 
-This is the plan for the current development phase:
+### 2.2. Features
 
-1.  **Project Cleanup:** Remove existing Astro.js files and dependencies to prepare for a new React project.
-2.  **Dependency Installation:** Install React, React Router, Firebase, and Tailwind CSS.
-3.  **Project Structure:** Create the folder structure for a scalable React application.
-4.  **Firebase Configuration:** Set up the Firebase configuration file.
-5.  **Basic Authentication Flow:** Implement registration and login pages.
-6.  **Basic Routing:** Set up the main application router with public and protected routes.
+*   **Hero Section:** A main greeting for Diwali.
+*   **Interactive Element:** An animated "field" of glowing diyas to create a sense of warmth and celebration.
+*   **Festive Message:** A short section with a heartfelt Diwali wish.
+
+## 3. Current Plan: Initial Build
+
+Here is the plan to create the first version of the Diwali celebration website:
+
+1.  **Setup Basic Structure:**
+    *   Modify the main layout (`src/layouts/Layout.astro`) to include the dark background, festive fonts from Google Fonts, and basic CSS reset.
+2.  **Build the Main Page:**
+    *   Update the `src/pages/index.astro` file to define the page structure.
+    *   Add a hero section with the main heading "Happy Diwali!".
+    *   Add a paragraph with a festive message.
+3.  **Create Interactive Component:**
+    *   Create a new React component `src/components/AnimatedDiyas.jsx`.
+    *   This component will render multiple "diya" elements with a glowing and flickering animation using CSS.
+4.  **Integrate and Style:**
+    *   Import and add the `AnimatedDiyas` component to the `index.astro` page.
+    *   Apply final styling to all elements, ensuring a polished and cohesive look.
+    *   Ensure the page is responsive on mobile devices.

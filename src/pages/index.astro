@@ -1,37 +1,14 @@
+
 ---
-// Component Imports
-import Counter from '../components/Counter';
-
-const someProps = {
-	count: 0,
-};
-
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
+import Layout from '../layouts/Layout.astro';
+import AnimatedDiyas from '../components/AnimatedDiyas.jsx';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<style>
-			html,
-			body {
-				font-family: system-ui;
-				margin: 0;
-			}
-			body {
-				padding: 2rem;
-			}
-		</style>
-	</head>
-	<body>
-		<main>
-			<Counter {...someProps} client:visible>
-				<h1>Hello, React!</h1>
-			</Counter>
-		</main>
-	</body>
-</html>
+<Layout title="Happy Diwali!">
+    <main>
+        <h1 style="font-family: 'Lobster', cursive; font-size: 4rem; color: #ffd700; margin-top: 2rem;">Happy Diwali!</h1>
+        <p style="font-size: 1.2rem; color: #ff8c00;">May the festival of lights fill your home with happiness, joy, and prosperity. Wishing you and your family a very happy Diwali!</p>
+        <AnimatedDiyas client:visible />
+    </main>
+</Layout>
+
